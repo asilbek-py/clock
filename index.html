@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktiv Vaqt Ko'rsatgich</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Vaqt Ko'rsatgich</h1>
+            <p>Hozirgi vaqtni ko'rsatadi</p>
+        </div>
+        
+        <div class="time-display">
+            <div class="time-unit">
+                <div class="time-value" id="hours">00</div>
+                <div class="time-label">Soat</div>
+            </div>
+            <div class="colon">:</div>
+            <div class="time-unit">
+                <div class="time-value" id="minutes">00</div>
+                <div class="time-label">Daqiqa</div>
+            </div>
+            <div class="colon">:</div>
+            <div class="time-unit">
+                <div class="time-value" id="seconds">00</div>
+                <div class="time-label">Soniya</div>
+            </div>
+        </div>
+        
+        <div class="ampm" id="ampm">AM</div>
+        
+        <div class="date" id="date">Yakshanba, 1 Yanvar 2023</div>
+        
+        <div class="controls">
+            <button id="themeToggle">Fon Rangini O'zgartirish</button>
+            <button id="formatToggle">24 soatlik format</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
